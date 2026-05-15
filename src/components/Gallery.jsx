@@ -34,9 +34,9 @@ function Gallery() {
                 alt={image.alt}
                 className={`w-full object-cover transition duration-500 group-hover:scale-105 ${
                   image.layout === 'featured'
-                    ? 'h-[30rem] lg:h-full'
+                    ? 'h-80 sm:h-[30rem] lg:h-full'
                     : image.layout === 'wide'
-                      ? 'h-72'
+                      ? 'h-64 sm:h-72'
                       : 'h-60'
                 }`}
                 decoding="async"

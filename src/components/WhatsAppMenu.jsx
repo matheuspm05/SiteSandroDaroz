@@ -8,7 +8,7 @@ function WhatsAppMenu({ align = 'right', direction = 'down', onSelect }) {
   return (
     <div
       role="menu"
-      className={`absolute z-30 w-72 rounded-[1.25rem] border border-[color:var(--line)] bg-[color:var(--paper)] p-2 shadow-2xl shadow-black/10 ${placement} ${alignment}`}
+      className={`absolute z-30 w-[min(18rem,calc(100vw-2rem))] rounded-[1.25rem] border border-[color:var(--line)] bg-[color:var(--paper)] p-2 shadow-2xl shadow-black/10 ${placement} ${alignment}`}
     >
       {clinics.map((clinic) => (
         <a

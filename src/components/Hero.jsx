@@ -26,7 +26,7 @@ function Hero() {
         <div className="absolute inset-x-0 bottom-0 h-56 bg-[linear-gradient(180deg,transparent,rgba(5,21,20,0.72))]" />
       </div>
 
-      <div className="relative mx-auto flex min-h-[calc(100vh-105px)] max-w-7xl flex-col justify-between gap-12 px-4 pb-0 pt-12 sm:px-6 sm:pb-12 lg:px-8 lg:py-16">
+      <div className="relative mx-auto flex max-w-7xl flex-col justify-start gap-10 px-4 pb-0 pt-12 sm:min-h-[calc(100vh-105px)] sm:justify-between sm:gap-12 sm:px-6 sm:pb-12 lg:px-8 lg:py-16">
         <div className="max-w-3xl">
           <div className="max-w-2xl">
             <p className="whitespace-pre-line text-sm font-semibold uppercase tracking-[0.2em] text-[#9fd7cf]">
@@ -82,11 +82,11 @@ function Hero() {
           </div>
         </div>
 
-        <div className="relative mt-2 min-h-72 overflow-hidden sm:hidden">
+        <div className="relative mt-2 min-h-[23rem] overflow-hidden sm:hidden">
           <div className="absolute inset-x-[-2rem] bottom-[-8rem] h-72 rounded-full bg-white/[0.045]" />
           <img
             alt="Retrato do Dr. Sandro Daroz"
-            className="absolute bottom-0 left-1/2 h-80 w-auto max-w-none -translate-x-1/2 object-contain object-bottom drop-shadow-[0_1rem_2rem_rgba(4,18,17,0.34)]"
+            className="absolute bottom-0 left-1/2 h-[22rem] w-auto max-w-none -translate-x-1/2 object-contain object-bottom drop-shadow-[0_1rem_2rem_rgba(4,18,17,0.34)]"
             src={dentist.portrait}
           />
         </div>

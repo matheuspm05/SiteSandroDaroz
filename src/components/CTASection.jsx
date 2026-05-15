@@ -26,7 +26,7 @@ function CTASection() {
             <button
               aria-expanded={whatsAppOpen}
               aria-haspopup="menu"
-              className="rounded-full bg-[color:var(--sea-deep)] px-6 py-4 font-semibold text-white transition hover:bg-[color:var(--ink)]"
+              className="w-full rounded-full bg-[color:var(--sea-deep)] px-6 py-4 font-semibold text-white transition hover:bg-[color:var(--ink)] sm:w-auto"
               onClick={() => setWhatsAppOpen((open) => !open)}
               type="button"
             >
