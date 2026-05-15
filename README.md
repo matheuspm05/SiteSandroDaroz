@@ -98,9 +98,37 @@ public/icons/
 
 As imagens da galeria ja usam versoes otimizadas em `WebP` para melhorar o carregamento da pagina.
 
-## Publicacao
+## Publicacao no GitHub Pages
 
-Para gerar a versao de producao:
+O projeto ja esta preparado para deploy automatico no GitHub Pages com GitHub Actions.
+
+Depois de subir o repositorio para o GitHub:
+
+1. Abra `Settings` > `Pages`.
+2. Em `Build and deployment`, selecione `GitHub Actions`.
+3. Faca push na branch `main`.
+
+O workflow em:
+
+```text
+.github/workflows/deploy.yml
+```
+
+vai instalar as dependencias, gerar o build e publicar automaticamente.
+
+Como o repositorio esperado e `site-dr-sandro`, o Vite esta configurado com:
+
+```js
+base: '/site-dr-sandro/'
+```
+
+Se voce publicar com outro nome de repositorio, altere esse valor em:
+
+```text
+vite.config.js
+```
+
+Para gerar a versao de producao localmente:
 
 ```bash
 npm run build
