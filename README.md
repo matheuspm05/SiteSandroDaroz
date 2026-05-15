@@ -44,6 +44,7 @@ npm run dev
 npm run build
 npm run lint
 npm run preview
+npm run deploy
 ```
 
 ## Onde editar os dados
@@ -100,21 +101,7 @@ As imagens da galeria ja usam versoes otimizadas em `WebP` para melhorar o carre
 
 ## Publicacao no GitHub Pages
 
-O projeto ja esta preparado para deploy automatico no GitHub Pages com GitHub Actions.
-
-Depois de subir o repositorio para o GitHub:
-
-1. Abra `Settings` > `Pages`.
-2. Em `Build and deployment`, selecione `GitHub Actions`.
-3. Faca push na branch `main`.
-
-O workflow em:
-
-```text
-.github/workflows/deploy.yml
-```
-
-vai instalar as dependencias, gerar o build e publicar automaticamente.
+O projeto esta preparado para deploy no GitHub Pages usando a branch `gh-pages`.
 
 Como o repositorio esperado e `site-dr-sandro`, o Vite esta configurado com:
 
@@ -128,7 +115,21 @@ Se voce publicar com outro nome de repositorio, altere esse valor em:
 vite.config.js
 ```
 
-Para gerar a versao de producao localmente:
+Depois de subir o repositorio para o GitHub:
+
+1. Rode:
+
+```bash
+npm run deploy
+```
+
+2. No GitHub, abra `Settings` > `Pages`.
+3. Em `Build and deployment`, selecione `Deploy from a branch`.
+4. Escolha a branch `gh-pages` e a pasta `/ (root)`.
+
+O comando `npm run deploy` executa o build e publica o conteudo de `dist/` na branch `gh-pages`.
+
+Para gerar a versao de producao localmente sem publicar:
 
 ```bash
 npm run build

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { dentist, navItems } from '../data/siteData'
 import useDismissibleMenu from '../hooks/useDismissibleMenu'
+import assetPath from '../utils/assetPath'
 import WhatsAppMenu from './WhatsAppMenu'
 
 function Header() {
@@ -16,7 +17,7 @@ function Header() {
             <img
               alt="Logo Dr. Sandro Daroz"
               className="absolute left-1/2 top-1/2 w-[120%] max-w-none -translate-x-1/2 -translate-y-1/2"
-              src="/images/logo.png"
+              src={assetPath('images/logo.png')}
             />
           </span>
           <span className="hidden border-l border-[color:var(--line)] pl-4 text-sm leading-5 text-[color:var(--muted)] sm:block">

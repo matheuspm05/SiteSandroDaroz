@@ -1,3 +1,5 @@
+import assetPath from '../utils/assetPath'
+
 export const dentist = {
   name: 'Dr. Sandro Daroz',
   cro: 'CRO-ES 2549',
@@ -11,7 +13,7 @@ export const dentist = {
     'Há mais de 30 anos, o Dr. Sandro une implantodontia, escuta cuidadosa e explicações objetivas para que cada paciente entenda o próprio caso antes de decidir o próximo passo.',
   description:
     'Com uma trajetória consolidada na odontologia e atuação voltada à implantodontia, o Dr. Sandro Daroz construiu um atendimento que combina precisão técnica com proximidade. A avaliação é feita com calma, o plano é explicado com clareza e cada indicação considera saúde, função, estética e bem-estar.',
-  portrait: '/images/foto sandro perfil.jpg',
+  portrait: assetPath('images/foto sandro perfil.png'),
 }
 
 export const heroStats = [
@@ -160,25 +162,25 @@ export const galleryContent = {
 export const galleryImages = [
   {
     id: 1,
-    src: '/images/generated/clinic-interior.webp',
+    src: assetPath('images/generated/clinic-interior.webp'),
     alt: 'Sala clínica odontológica moderna',
     layout: 'featured',
   },
   {
     id: 2,
-    src: '/images/generated/reception.webp',
+    src: assetPath('images/generated/reception.webp'),
     alt: 'Recepção acolhedora de consultório odontológico',
     layout: 'stacked',
   },
   {
     id: 3,
-    src: '/images/generated/facade.webp',
+    src: assetPath('images/generated/facade.webp'),
     alt: 'Fachada moderna de consultório odontológico',
     layout: 'stacked',
   },
   {
     id: 4,
-    src: '/images/generated/hero-dentist.webp',
+    src: assetPath('images/generated/hero-dentist.webp'),
     alt: 'Profissional em ambiente odontológico',
     layout: 'wide',
   },

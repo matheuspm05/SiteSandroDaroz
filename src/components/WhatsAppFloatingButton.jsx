@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import useDismissibleMenu from '../hooks/useDismissibleMenu'
+import assetPath from '../utils/assetPath'
 import WhatsAppMenu from './WhatsAppMenu'
 
 function WhatsAppFloatingButton() {
@@ -22,7 +23,7 @@ function WhatsAppFloatingButton() {
             alt=""
             aria-hidden="true"
             className="h-full w-full object-cover"
-            src="/icons/icone zap.png"
+            src={assetPath('icons/icone zap.png')}
           />
         </button>
       </div>
